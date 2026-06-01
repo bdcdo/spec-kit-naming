@@ -1,0 +1,34 @@
+# Professional Naming — configuracao do projeto
+# Copie para naming-config.yml e ajuste. Todos os campos sao opcionais;
+# valores ausentes caem nos defaults da extensao (extension.yml -> config.defaults).
+
+# Mercado primario (afeta linguas e dominios priorizados).
+primary_market: "Brasil"
+
+# TLDs verificados conceitualmente na Fase 3 (Triagem).
+domain_tlds: [".com.br", ".ia.br", ".com"]
+
+# Minimo de candidatos gerados na Fase 2 (Geracao Criativa).
+min_candidates: 100
+
+# Perfil de silabas-alvo para o som dos nomes.
+syllable_target: "2-3"
+
+# Diretorio (relativo a raiz do projeto) onde os artefatos sao gravados.
+# Cada sessao cria <output_dir>/<NNN>-<slug>/.
+output_dir: "naming"
+
+# Padroes a evitar como restricao dura — terminacoes, prefixos, raizes,
+# territorios tematicos. Especifico do projeto. Exemplos:
+#   - "terminacao -x"
+#   - "prefixo lex-"
+#   - "territorio precisao/filtro"
+avoid_patterns: []
+
+# Nomes ou territorios ja descartados explicitamente, com motivo.
+# Especifico do projeto. Exemplos:
+#   - name: "Diapasao"
+#     reason: "horrivel"
+#   - name: "Noema"
+#     reason: "parece nome de pessoa"
+kill_rules: []

@@ -1,0 +1,9 @@
+# Config local do projeto (gerado a partir do template, pode conter ajustes próprios)
+naming-config.yml
+naming-config.local.yml
+
+# Artefatos de sessões de naming, se a extensão for testada no próprio repo
+naming/
+
+# Sistema
+.DS_Store

@@ -1,0 +1,40 @@
+schema_version: "1.0"
+
+extension:
+  id: naming
+  name: "Professional Naming"
+  version: "1.0.0"
+  description: "Senior naming consultant workflow: strategic brief, creative generation, screening, stress test, and shortlist for company/product/app/library names."
+  author: "Bruno da Cunha de Oliveira"
+  repository: "https://github.com/bdcdo/spec-kit-naming"
+  homepage: "https://github.com/bdcdo/spec-kit-naming"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=0.2.0"
+
+provides:
+  commands:
+    - name: speckit.naming.start
+      file: commands/speckit.naming.start.md
+      description: "Run the full 5-phase naming process (brief -> generate -> evaluate -> stress test -> shortlist)."
+
+  config:
+    - name: "naming-config.yml"
+      template: "naming-config.template.yml"
+      description: "Naming defaults: market, domain TLDs, candidate volume, output directory, avoid-patterns."
+      required: false
+
+tags:
+  - naming
+  - branding
+  - product
+  - creative
+
+config:
+  defaults:
+    primary_market: "Brasil"
+    domain_tlds: [".com.br", ".ia.br", ".com"]
+    min_candidates: 100
+    syllable_target: "2-3"
+    output_dir: "naming"
